@@ -172,21 +172,3 @@ Deben seguir visibles durante W1 para no perder trazabilidad de riesgos (insumo 
 | **MoP** (desempeño) | Actualización cada `5 s` (`MOE-02`); latencia local `< 500 ms` (parte operativa de `MOE-01`) | Derivar como requisito de rendimiento/tiempo manteniendo tolerancias o puntos de medición como pendientes. |
 | **Umbral operacional** | `CO₂ > 1000 ppm`, `T > 38 °C`, `ICA > 150`, flujo `> 25 veh/min` | Reglas que activan clasificación o alerta; conservar exactas y sujetas a validación (`OPEN-03`, `AP-04`, `AP-06`). |
 | **Restricción** | Alimentación solar/baterías y consumo máximo `1.5 W` (`NEED-07`); operación exterior; conservación mínima de `50 lecturas` | Derivar como restricción/condición límite del sistema sin definir arquitectura física ni omitir `AP-07`/`AP-02`. |
-
----
-
-## 7. Criterio de salida hacia Issues #2 y #3
-
-La auditoría B1–B4 queda completa como línea base de entrada para derivar requisitos candidatos (`ET-REQ-xxx`):
-
-- **Issue #2 (Jackeline – B1/B2):** derivar desde `NEED-01`–`NEED-08`, `NEED-10`, `NEED-11` y `UC-01`–`UC-06`, `UC-08`, respetando las brechas de Sección 2 y manteniendo `NEED-09`/`UC-07` marcados como fase futura.
-- **Issue #3 (Alexander – B3/condiciones externas):** derivar desde `FL-01`–`FL-09`, condiciones de frontera, metadatos mínimos y restricciones externas, atendiendo especialmente las brechas direccionales (`AUD-05`) y `AP-01`–`AP-08` sin inventar valores.
-- **Issue #7 (Alexander – AP):** consolidar `AP-01`–`AP-08` incorporando los matices de `AUD-07` y dando visibilidad a los seis `OPEN` restantes.
-
-**Checklist de cierre del Issue #1:**
-- [x] Se auditaron `NEED-01`–`NEED-11`, `UC-01`–`UC-08`, `FL-01`–`FL-11` y `MOE-01`–`MOE-07`.
-- [x] Se documentaron discrepancias entre CSV, Markdown y `EcoTrafico_CajaNegra-v2.sysml` sin alterar `01_caja_negra/`.
-- [x] Se analizaron las celdas vacías sin rellenarlas artificialmente.
-- [x] No se introdujeron componentes internos, tecnologías ni valores inventados.
-- [x] La IA predictiva a 30 min se mantuvo explícitamente como fase futura.
-- [ ] Pendiente: revisión cruzada mediante Pull Request desde `feature/lab4-auditoria` por un integrante distinto del autor.
