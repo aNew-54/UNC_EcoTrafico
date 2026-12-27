@@ -33,10 +33,9 @@ Este documento audita los artefactos consolidados de Caja Negra (`B1` a `B4`, es
 | **B2** | `02_casos_uso_B2.csv`, `02b_actores_B2.csv`, `02_Escenarios_B2.md` | 8 casos de uso (`UC-01`–`UC-08`) y 11 actores/entidades (`ACT-01`–`ACT-11`) |
 | **B3** | `03_flujos_contexto_B3.csv`, `03b_elementos_contexto_B3.csv` | 11 flujos de contexto (`FL-01`–`FL-11`) y 13 elementos (`CTX-01`–`CTX-13`) |
 | **B4** | `04_medidas_efectividad_B4.csv`, `04_MoE_y_criterios_operacionales.md` | 7 medidas/criterios (`MOE-01`–`MOE-07`) |
-| **Trazabilidad y soporte** | `05_trazabilidad_B1_B4.csv`, `06_relaciones_actor_caso_uso.csv`, `07_asuntos_abiertos_mapeo_labo.csv`, `01_Caso_y_alcance.md`, `03_Relaciones_y_trazabilidad.md`, `05_Asuntos_abiertos_y_riesgos.md`, `06_Consolidacion_y_punto_partida_W1.md` | 14 asuntos generales (`OPEN-01`–`OPEN-14`), mapeo de 8 asuntos de laboratorio (`AP-01`–`AP-08`), 7 decisiones (`DEC-01`–`DEC-07`) |
+| **Trazabilidad y soporte** | `05_trazabilidad_B1_B4.csv`, `06_relaciones_actor_caso_uso.csv`, `07_asuntos_abiertos_mapeo_laboratorio.csv`, `01_Caso_y_alcance.md`, `03_Relaciones_y_trazabilidad.md`, `05_Asuntos_abiertos_y_riesgos.md`, `06_Consolidacion_y_punto_partida_W1.md` | 14 asuntos generales (`OPEN-01`–`OPEN-14`), mapeo de 8 asuntos de laboratorio (`AP-01`–`AP-08`), 7 decisiones (`DEC-01`–`DEC-07`) |
 | **Modelo SysML v2** | `01_caja_negra/model/sysml/EcoTrafico_CajaNegra-v2.sysml` | Paquete `EcoTrafico_CajaNegra`, puertos tipados, flujos `FL-01`–`FL-11`, `NEED-01`–`NEED-11`, `UC-01`–`UC-08`, `MOE-01`–`MOE-07` y vistas |
 
-> **Nota de nomenclatura detectada:** `06_Consolidacion_y_punto_partida_W1.md` menciona `data/07_asuntos_abiertos_mapeo_laboratorio.csv`, mientras que el archivo real entregado es `07_asuntos_abiertos_mapeo_labo.csv`. Prevalece el nombre físico real del repositorio.
 
 ---
 
@@ -113,9 +112,9 @@ Durante el contraste entre CSV, Markdown y `01_caja_negra/model/sysml/EcoTrafico
 | `AUD-04` | `EcoTrafico_CajaNegra-v2.sysml` (`MOE05`) y `05_trazabilidad_B1_B4.csv` vs. `02_casos_uso_B2.csv` (`UC-06`) | `MOE-05` aparece vinculado a `NEED-11` en `.sysml` y CSV de trazabilidad, pero `UC-06` solo tiene `MOE-04` (no `MOE-05`), y no existe ninguna MoE específica de protección/privacidad frente a divulgación indebida. | Registrar esta brecha al derivar requisitos de acceso/privacidad (`NEED-11`) y al planificar su verificación (Issue #5). |
 | `AUD-05` | `03_flujos_contexto_B3.csv` y `.sysml` (`FL-03`, `FL-07`, `FL-08`) vs. escenarios `UC-01`, `UC-05`, `UC-06`, `UC-08` | En `.sysml`, `OperadorCentroControl` declara `port informacionIntegrada`, pero `FL-03` solo conecta `soi` con `analista`. Además, `FL-07` es solo de entrada (`tecnico → soi`, sin flujo explícito de respuesta de estado/pendientes) y `FL-08` es solo de entrada (`conectividad → soi`, sin flujo explícito de envío/sincronización hacia la red externa). | Al derivar requisitos de interfaz y contexto (Issue #3), explicitar si esos intercambios de retorno son flujos bidireccionales implícitos o si requieren aclaración en el modelo W1 sin alterar `01_caja_negra/`. |
 | `AUD-06` | `01_interesados_necesidades_B1.csv` (`STK-07`, `STK-08`) vs. `02b_actores_B2.csv` | `STK-07` (energía) y `STK-08` (comunicaciones) no tienen un ID `ACT-xx` propio en `02b_actores_B2.csv` (aparecen atendidos vía `ACT-05`/`ACT-08` o texto en `UC-05`). | Consistente si no interactúan directamente en primera fase, pero conviene aclararlo al validar responsabilidades en `AP-07` y `AP-02`. |
-| `AUD-07` | `07_asuntos_abiertos_mapeo_labo.csv` vs. guía Lab 04 (Actividad 7) | En `AP-05`, el CSV mapea únicamente `OPEN-05` (plazo remoto), mientras la guía añade precisión de **inicio/fin de la medición de `500 ms`**. En `AP-06`, el CSV mapea solo `OPEN-13` (ventana de coincidencia), mientras la guía añade **ubicación del conteo vehicular**. | En el Issue #7 se deben cubrir **ambos** alcances dentro de `AP-05` y `AP-06` y mantener visibles los `OPEN` sin código `AP`. |
+| `AUD-07` | `07_asuntos_abiertos_mapeo_laboratorio.csv` vs. guía Lab 04 (Actividad 7) | En `AP-05`, el CSV mapea únicamente `OPEN-05` (plazo remoto), mientras la guía añade precisión de **inicio/fin de la medición de `500 ms`**. En `AP-06`, el CSV mapea solo `OPEN-13` (ventana de coincidencia), mientras la guía añade **ubicación del conteo vehicular**. | En el Issue #7 se deben cubrir **ambos** alcances dentro de `AP-05` y `AP-06` y mantener visibles los `OPEN` sin código `AP`. |
 | `AUD-08` | `EcoTrafico_CajaNegra-v2.sysml` (`ObservacionAmbientalVial`, `AlertaContextualizada`) | `ica` y `materialParticulado` no declaran unidad/escala en el modelo (`AP-04`/`OPEN-02`); `marcaTemporal` y `referenciaEspacial` están tipados como `String` sin formato/zona horaria definida. `AlertaContextualizada` sí incluye `estadoCalidad`, aunque `FL-02` en CSV no lo enumera explícitamente. | Precisar qué metadatos mínimos debe exigir el requisito de observación/alerta dejando escala y formato como pendientes donde corresponda. |
-| `AUD-09` | `06_Consolidacion_y_punto_partida_W1.md` vs. nombre físico del CSV | Referencia a `07_asuntos_abiertos_mapeo_laboratorio.csv` en lugar de `07_asuntos_abiertos_mapeo_labo.csv`. | Documentar el nombre físico real del repositorio; no renombrar archivos en `01_caja_negra/`. |
+
 
 ---
 
@@ -136,7 +135,7 @@ Durante el contraste entre CSV, Markdown y `01_caja_negra/model/sysml/EcoTrafico
 
 ## 5. Control de asuntos abiertos (`AP-01`–`AP-08` y `OPEN-01`–`OPEN-14`)
 
-### 5.1. Asuntos mapeados al laboratorio (`07_asuntos_abiertos_mapeo_labo.csv`)
+### 5.1. Asuntos mapeados al laboratorio (`07_asuntos_abiertos_mapeo_laboratorio.csv`)
 
 | AP | OPEN | Asunto | Impacto directo en la derivación W1 |
 |---|---|---|---|
