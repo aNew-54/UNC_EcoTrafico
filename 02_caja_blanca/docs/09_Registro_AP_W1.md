@@ -9,7 +9,7 @@
 | **Fecha de revisión** | 28-12-2026 |
 | **Entorno de modelado** | Aliot SysML v2 |
 | **Salida principal** | `02_caja_blanca/data/11_registro_AP_W1.csv` |
-| **Fuentes (solo lectura)** | `01_caja_negra/data/07_asuntos_abiertos_mapeo_laboratorio.csv`, `02_caja_blanca/docs/07_Auditoria_fuentes_W1.md`, `02_caja_blanca/data/08_catalogo_requisitos_W1.csv`, `02_caja_blanca/docs/08_Revision_calidad_W1.md`, `02_caja_blanca/data/09_matriz_verificacion.csv`, `02_caja_blanca/data/10_trazabilidad.csv` |
+| **Fuentes (solo lectura)** | `01_caja_negra/data/07_asuntos_abiertos_mapeo_laboratorio.csv`, `02_caja_blanca/docs/07_Auditoria_fuentes_W1.md`, `02_caja_blanca/data/08_catalogo_requisitos_W1.csv`, `02_caja_blanca/docs/08_Revision_calidad_W1.md`, `02_caja_blanca/data/09_matriz_verificacion_W1.csv`, `02_caja_blanca/data/10_trazabilidad_W1.csv` |
 
 ---
 
@@ -34,10 +34,10 @@ Este documento acompaña al registro consolidado `02_caja_blanca/data/11_registr
 | `AP` de laboratorio registrados (`AP-01`–`AP-08`) | 8 | 8 `Abierto` · 0 `Cerrado` |
 | `OPEN` sin código `AP` registrados | 6 | 5 de primera fase (`OPEN-03, 09, 11, 12, 14`) · 1 de fase futura (`OPEN-10`) — todos `Abierto` |
 | Requisitos en `08_catalogo_requisitos_W1.csv` | 30 | 22 `Candidato` · 8 `Pendiente de validación` (`ET-REQ-014, 015, 017, 023, 026, 027, 028, 030`) |
-| Requisitos en `09_matriz_verificacion.csv` | 30 | **22 `Bloqueado`** · **8 `Planificado`** (`ET-REQ-001, 002, 003, 010, 013, 021, 024, 029`) |
+| Requisitos en `09_matriz_verificacion_W1.csv` | 30 | **22 `Bloqueado`** · **8 `Planificado`** (`ET-REQ-001, 002, 003, 010, 013, 021, 024, 029`) |
 | Alcance por fase en el catálogo W1 | 30 | 27 `Primera fase` · 2 `Primera fase condicionada` (`ET-REQ-004, 017`) · 1 `Futura` (`ET-REQ-030`) |
 
-> **Criterio de cautela:** los 8 requisitos en estado `Planificado` dentro de `09_matriz_verificacion.csv` permiten preparar el protocolo de prueba, pero **no pueden pasar a «Validado»** mientras sigan vigentes sus asuntos `AP`/`OPEN` (coherente con `08_Revision_calidad_W1.md`).
+> **Criterio de cautela:** los 8 requisitos en estado `Planificado` dentro de `09_matriz_verificacion_W1.csv` permiten preparar el protocolo de prueba, pero **no pueden pasar a «Validado»** mientras sigan vigentes sus asuntos `AP`/`OPEN` (coherente con `08_Revision_calidad_W1.md`).
 
 ---
 
@@ -70,15 +70,15 @@ Respecto del mapeo base en `01_caja_negra/data/07_asuntos_abiertos_mapeo_laborat
 |---|---|
 | `ID_AP` en `OPEN-03`, `OPEN-09`, `OPEN-10`, `OPEN-11`, `OPEN-12`, `OPEN-14` | **Legítima:** ninguno posee código `AP` en `07_asuntos_abiertos_mapeo_laboratorio.csv`. No se inventan códigos `AP-09`–`AP-14`. |
 | `Evidencia_Cierre` en las 14 filas | **Legítima:** ningún asunto tiene decisión aprobada ni evidencia documental que habilite su cierre. |
-| `Verificacion_Bloqueada` en `OPEN-03` | **Legítima:** su único requisito afectado (`ET-REQ-002`) figura en estado `Planificado`, no `Bloqueado`, en `09_matriz_verificacion.csv`. |
+| `Verificacion_Bloqueada` en `OPEN-03` | **Legítima:** su único requisito afectado (`ET-REQ-002`) figura en estado `Planificado`, no `Bloqueado`, en `09_matriz_verificacion_W1.csv`. |
 
-### 4.2. Celdas vacías legítimas preservadas en `10_trazabilidad.csv`
+### 4.2. Celdas vacías legítimas preservadas en `10_trazabilidad_W1.csv`
 
-Se confirma que en `10_trazabilidad.csv` no se rellenaron artificialmente las ausencias justificadas por Caja Negra: `ET-REQ-026` y `ET-REQ-027` (`NEED-07`, restricción sin MoE), `ET-REQ-028` (operación exterior sin flujo ni MoE), `ET-REQ-005` y `ET-REQ-018` (`AUD-05`, brecha de retorno de `FL-07` y sin MoE), `ET-REQ-009` (`AUD-04`, sin MoE de privacidad) y los requisitos de interfaz/restricción sin MoE directa (`ET-REQ-002, 010, 013, 014, 015, 016, 017, 024, 025, 029`).
+Se confirma que en `10_trazabilidad_W1.csv` no se rellenaron artificialmente las ausencias justificadas por Caja Negra: `ET-REQ-026` y `ET-REQ-027` (`NEED-07`, restricción sin MoE), `ET-REQ-028` (operación exterior sin flujo ni MoE), `ET-REQ-005` y `ET-REQ-018` (`AUD-05`, brecha de retorno de `FL-07` y sin MoE), `ET-REQ-009` (`AUD-04`, sin MoE de privacidad) y los requisitos de interfaz/restricción sin MoE directa (`ET-REQ-002, 010, 013, 014, 015, 016, 017, 024, 025, 029`).
 
-### 4.3. Desalineaciones menores entre `08_catalogo_requisitos_W1.csv` y `09_matriz_verificacion.csv`
+### 4.3. Desalineaciones menores entre `08_catalogo_requisitos_W1.csv` y `09_matriz_verificacion_W1.csv`
 
-| Requisito | En `08_catalogo_requisitos_W1.csv` (`Asuntos_Pendientes`) | En `09_matriz_verificacion.csv` (`AP_OPEN`) | Acción sugerida al conciliar |
+| Requisito | En `08_catalogo_requisitos_W1.csv` (`Asuntos_Pendientes`) | En `09_matriz_verificacion_W1.csv` (`AP_OPEN`) | Acción sugerida al conciliar |
 |---|---|---|---|
 | `ET-REQ-002` | `AP-04; AP-05; OPEN-02; OPEN-03; OPEN-05; OPEN-12` | `AP-04; OPEN-03; OPEN-12` | Retirar `AP-05; OPEN-05` del catálogo (según hallazgo de Evelin en `08_Revision_calidad_W1.md`). |
 | `ET-REQ-003` | `AP-03; OPEN-01; OPEN-12; OPEN-14` | `AP-03; OPEN-14` | Revisar si `OPEN-12` (reglas de calidad histórica) se incorpora también a `09_matriz`. |
