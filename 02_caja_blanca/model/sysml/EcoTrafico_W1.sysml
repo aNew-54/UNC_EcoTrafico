@@ -718,10 +718,9 @@ package EcoTrafico_W1 {
     }
 
     // ------------------------------------------------------------
-    // Derivación: necesidades B1 (y MoE B4 que fijan valores) -> ET-REQ
-    // Según Fuente_Primaria y Fuentes_Secundarias del catálogo W1.
-    // La matriz NEED-UC-FL-REQ-MOE del PR #16 aún no está integrada;
-    // cuando se integre, contrastar estas conexiones con 10_trazabilidad_W1.csv.
+    // Derivación: necesidades B1 -> ET-REQ según Fuente_Primaria y
+    // Fuentes_Secundarias del catálogo W1; MoE B4 -> ET-REQ según la
+    // columna MoE de 02_caja_blanca/data/10_trazabilidad_W1.csv.
     // ------------------------------------------------------------
     #derivation connection derivacionNeed01 {
         end #original ::> NEED01_InformacionIntegrada;
@@ -788,14 +787,6 @@ package EcoTrafico_W1 {
         end #derive ::> 'ET-REQ-013';
         end #derive ::> 'ET-REQ-029';
     }
-    #derivation connection derivacionMoe02 {
-        end #original ::> MOE02;
-        end #derive ::> 'ET-REQ-011';
-    }
-    #derivation connection derivacionMoe01 {
-        end #original ::> MOE01;
-        end #derive ::> 'ET-REQ-012';
-    }
     #derivation connection derivacionNeed07 {
         end #original ::> NEED07_AutonomiaConsumo;
         end #derive ::> 'ET-REQ-026';
@@ -803,6 +794,45 @@ package EcoTrafico_W1 {
     }
     #derivation connection derivacionNeed09 {
         end #original ::> NEED09_DatosParaAnalitica;
+        end #derive ::> 'ET-REQ-030';
+    }
+    #derivation connection derivacionMoe04 {
+        end #original ::> MOE04;
+        end #derive ::> 'ET-REQ-001';
+        end #derive ::> 'ET-REQ-003';
+        end #derive ::> 'ET-REQ-006';
+        end #derive ::> 'ET-REQ-022';
+        end #derive ::> 'ET-REQ-023';
+    }
+    #derivation connection derivacionMoe05 {
+        end #original ::> MOE05;
+        end #derive ::> 'ET-REQ-001';
+        end #derive ::> 'ET-REQ-003';
+        end #derive ::> 'ET-REQ-004';
+        end #derive ::> 'ET-REQ-008';
+    }
+    #derivation connection derivacionMoe03 {
+        end #original ::> MOE03;
+        end #derive ::> 'ET-REQ-007';
+        end #derive ::> 'ET-REQ-019';
+        end #derive ::> 'ET-REQ-020';
+        end #derive ::> 'ET-REQ-021';
+    }
+    #derivation connection derivacionMoe07 {
+        end #original ::> MOE07;
+        end #derive ::> 'ET-REQ-008';
+    }
+    #derivation connection derivacionMoe02 {
+        end #original ::> MOE02;
+        end #derive ::> 'ET-REQ-011';
+    }
+    #derivation connection derivacionMoe01 {
+        end #original ::> MOE01;
+        end #derive ::> 'ET-REQ-012';
+        end #derive ::> 'ET-REQ-021';
+    }
+    #derivation connection derivacionMoe06 {
+        end #original ::> MOE06;
         end #derive ::> 'ET-REQ-030';
     }
 
