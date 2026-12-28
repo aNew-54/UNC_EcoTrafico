@@ -12,7 +12,7 @@ package EcoTrafico_W1 {
     //
     // Asuntos abiertos AP-01..AP-08: no se inventan valores. Donde un
     // requisito lo cita en Asuntos_Pendientes, se registra con @Issue
-    // usando el texto de 07_asuntos_abiertos_mapeo_laboratorio.csv.
+    // usando el asunto de 02_caja_blanca/data/11_registro_AP_W1.csv.
     // ============================================================
 
     private import EcoTrafico_CajaNegra::*;
@@ -107,10 +107,10 @@ package EcoTrafico_W1 {
             text = "AP-03: Número y ubicación de intersecciones piloto";
         }
         @Issue {
-            text = "AP-04: Escala ICA, fuente y método de partículas";
+            text = "AP-04: Escala ICA, fuente y método de material particulado";
         }
         @Issue {
-            text = "AP-08: Canal y política de publicación ciudadana";
+            text = "AP-08: Canal y política de publicación ciudadana (y privacidad)";
         }
     }
 
@@ -133,7 +133,7 @@ package EcoTrafico_W1 {
         attribute umbralTemperatura_C : Real = 38.0;
         attribute umbralICA : Real = 150.0;
         @Issue {
-            text = "AP-04: Escala ICA, fuente y método de partículas";
+            text = "AP-04: Escala ICA, fuente y método de material particulado";
         }
         @Issue {
             text = "AP-05: Tiempo máximo de notificación remota";
@@ -176,7 +176,7 @@ package EcoTrafico_W1 {
             text = "Atiende la transparencia hacia ciudadanos y conductores bajo los lineamientos de la política de publicación institucional. (La restricción de no divulgar datos restringidos se cubre en ET-REQ-009).";
         }
         @Issue {
-            text = "AP-08: Canal y política de publicación ciudadana";
+            text = "AP-08: Canal y política de publicación ciudadana (y privacidad)";
         }
     }
 
@@ -196,7 +196,7 @@ package EcoTrafico_W1 {
             text = "Facilita el diagnóstico y mantenimiento oportuno ante interrupciones de operación o conectividad. Nota AUD-05: FL-07 en Caja Negra es solo de entrada (Técnico -> SoI); no existe flujo de salida explícito en B3 para el reporte.";
         }
         @Issue {
-            text = "AP-02: Significado de 50 lecturas";
+            text = "AP-02: Significado exacto de «50 lecturas» y política de desbordamiento";
         }
     }
 
@@ -216,10 +216,10 @@ package EcoTrafico_W1 {
             text = "Garantiza la confiabilidad e integridad de la información utilizada en monitoreo, alertas y análisis histórico. (La exposición de indicadores de calidad se cubre en ET-REQ-022; la inmutabilidad del registro original y el registro de incidencias se derivan por separado desde ET-REQ-010+).";
         }
         @Issue {
-            text = "AP-04: Escala ICA, fuente y método de partículas";
+            text = "AP-04: Escala ICA, fuente y método de material particulado";
         }
         @Issue {
-            text = "AP-08: Canal y política de publicación ciudadana";
+            text = "AP-08: Canal y política de publicación ciudadana (y privacidad)";
         }
     }
 
@@ -243,7 +243,7 @@ package EcoTrafico_W1 {
             lecturasRetenidas >= 50
         }
         @Issue {
-            text = "AP-02: Significado de 50 lecturas";
+            text = "AP-02: Significado exacto de «50 lecturas» y política de desbordamiento";
         }
     }
 
@@ -270,7 +270,7 @@ package EcoTrafico_W1 {
             text = "AP-03: Número y ubicación de intersecciones piloto";
         }
         @Issue {
-            text = "AP-04: Escala ICA, fuente y método de partículas";
+            text = "AP-04: Escala ICA, fuente y método de material particulado";
         }
         @Issue {
             text = "AP-06: Ventana de coincidencia temporal para criticidad";
@@ -293,7 +293,7 @@ package EcoTrafico_W1 {
             text = "Asegura la confidencialidad e integridad de la información institucional y ciudadana mediante control de permisos y auditoría. Nota AUD-04: no existe MoE específica de privacidad en Caja Negra.";
         }
         @Issue {
-            text = "AP-08: Canal y política de publicación ciudadana";
+            text = "AP-08: Canal y política de publicación ciudadana (y privacidad)";
         }
     }
 
@@ -316,7 +316,7 @@ package EcoTrafico_W1 {
             text = "AP-03: Número y ubicación de intersecciones piloto";
         }
         @Issue {
-            text = "AP-04: Escala ICA, fuente y método de partículas";
+            text = "AP-04: Escala ICA, fuente y método de material particulado";
         }
         @Issue {
             text = "AP-06: Ventana de coincidencia temporal para criticidad";
@@ -464,7 +464,7 @@ package EcoTrafico_W1 {
             text = "AP-03: Número y ubicación de intersecciones piloto";
         }
         @Issue {
-            text = "AP-08: Canal y política de publicación ciudadana";
+            text = "AP-08: Canal y política de publicación ciudadana (y privacidad)";
         }
     }
 
@@ -484,7 +484,7 @@ package EcoTrafico_W1 {
             text = "Formaliza la entrada de frontera FL-07 complementando el reporte técnico de ET-REQ-005. (El control de acceso se cubre en ET-REQ-009). Nota AUD-05: en Caja Negra FL-07 carece de flujo de salida explícito para la respuesta hacia el personal técnico; el alcance de control remoto permanece pendiente.";
         }
         @Issue {
-            text = "AP-02: Significado de 50 lecturas";
+            text = "AP-02: Significado exacto de «50 lecturas» y política de desbordamiento";
         }
     }
 
@@ -504,7 +504,7 @@ package EcoTrafico_W1 {
             text = "Formaliza la dependencia externa FL-08 respetando DEC-04 y OPEN-09 (sin seleccionar proveedor ni protocolo). Nota AUD-05: en Caja Negra no existe flujo explícito de salida hacia conectividad para los datos y alertas en tránsito.";
         }
         @Issue {
-            text = "AP-02: Significado de 50 lecturas";
+            text = "AP-02: Significado exacto de «50 lecturas» y política de desbordamiento";
         }
     }
 
@@ -524,7 +524,7 @@ package EcoTrafico_W1 {
             text = "Separa atómicamente la sincronización y confirmación de recuperación derivadas de ET-REQ-007. Depende de la interfaz FL-08 (ET-REQ-019); política de desbordamiento, orden, duplicidad y definición de confirmación válida siguen pendientes.";
         }
         @Issue {
-            text = "AP-02: Significado de 50 lecturas";
+            text = "AP-02: Significado exacto de «50 lecturas» y política de desbordamiento";
         }
     }
 
@@ -564,7 +564,7 @@ package EcoTrafico_W1 {
             text = "Formaliza la salida de frontera FL-09 y sus atributos en Caja Negra (EstadoCalidadInformacion). Concentra la exposición de los indicadores de calidad, complementando la clasificación de ET-REQ-006. (El control de acceso se cubre en ET-REQ-009). Excluye MOE-06 por ser fase futura (AUD-02).";
         }
         @Issue {
-            text = "AP-04: Escala ICA, fuente y método de partículas";
+            text = "AP-04: Escala ICA, fuente y método de material particulado";
         }
     }
 
@@ -639,7 +639,7 @@ package EcoTrafico_W1 {
             consumoElectrico_W <= 1.5
         }
         @Issue {
-            text = "AP-07: Perfil al que aplica 1.5 W";
+            text = "AP-07: Perfil operacional al que aplica 1.5 W";
         }
     }
 
@@ -659,7 +659,7 @@ package EcoTrafico_W1 {
             text = "Separa atómicamente la condición de autonomía energética respecto del límite numérico de 1.5 W (ET-REQ-026), sin dimensionar ni especificar componentes internos; la autonomía mínima sin insolación sigue pendiente (AP-07).";
         }
         @Issue {
-            text = "AP-07: Perfil al que aplica 1.5 W";
+            text = "AP-07: Perfil operacional al que aplica 1.5 W";
         }
     }
 
