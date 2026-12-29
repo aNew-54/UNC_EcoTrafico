@@ -5,7 +5,7 @@
 | Issue | #9 |
 | Responsable | Evelin (`evelin-vasquez-a`) |
 | Fecha | 28-12-2026 |
-| Versión de Aliot SysML v2 | [completar desde la pestaña Extensiones en VS Code] |
+| Versión de Aliot SysML v2 | 0.64.4 |
 | Archivo fuente | `02_caja_blanca/model/sysml/EcoTrafico_W1.sysml` |
 | Commit del modelo | `f90a1e2` |
 
@@ -21,7 +21,7 @@ Pestaña **Problems** en VS Code / Aliot (`SysML: ready`): **0 errores y 0 adver
 | Tabla de requisitos (`vistaRequisitosW1`) | `EcoTrafico_W1.csv` | `03_grid_requisitos.png` |
 | Matriz `Dependency` (trazas a `UC`) | `EcoTrafico_matriz_dependency_W1.csv` | `04_matriz_dependency.png` |
 | Matriz `Verify` (casos `VC-001`..`030`) | `EcoTrafico_matriz_verify_W1.csv` | `05_matriz_verify.png` |
-| Matriz de derivación (`NEED` y `MoE`) | No exportada / [indicar si GRV no la ofrece en esta versión] | — |
+| Matriz de derivación (`NEED` y `MoE`) | No exportada: en Aliot SysML v2 `0.64.4`, `GRV` → `Matrix` no ofrece la relación `#derivation connection` (solo `Depend` / `Verify`). | — |
 
 ## 3. Celdas vacías y relaciones ausentes
 - **Satisfacción (`satisfy`):** no hay relaciones `satisfy`. Es esperado en W1 porque la arquitectura lógica/física se desarrolla después (W2/W3).

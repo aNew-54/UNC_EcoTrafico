@@ -1,6 +1,6 @@
 ﻿Client,UC01_ConsultarCondicionesIntegradas,UC02_RecibirGestionarAlertaUmbral,UC03_ConsultarHistoricosTendencias,UC04_ConsultarInformacionPublica,UC05_GestionarContinuidadSincronizacion,UC06_RevisarCalidadEstadoInformacion,UC07_ObtenerDatosPreparadosParaPrediccion,UC08_RevisarCondicionCongestionCritica
 ET-REQ-001 consultaIntegradaVariables,x,,,,,,,
-ET-REQ-002 evaluacionUmbralesAlerta,,x,x,,,,,
+ET-REQ-002 evaluacionUmbralesAlerta,,x,,,,,,
 ET-REQ-003 consultaHistorica,,,x,,,,,
 ET-REQ-004 publicacionCiudadana,,,,x,,,,
 ET-REQ-005 reporteEstadoTecnico,,,,,x,,,
