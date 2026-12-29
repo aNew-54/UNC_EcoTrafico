@@ -10,7 +10,7 @@ Modelado del sistema EcoTráfico-IoT con ingeniería de sistemas basada en model
 | Carpeta | Fase | Estado |
 |---|---|---|
 | [`01_caja_negra/`](01_caja_negra/) | Caja Negra (B1–B4): interesados, necesidades, casos de uso, contexto y medidas de efectividad | Línea base; no se modifica |
-| [`02_caja_blanca/`](02_caja_blanca/) | Caja Blanca, W1: requisitos del sistema | En desarrollo |
+| [`02_caja_blanca/`](02_caja_blanca/) | Caja Blanca, W1: requisitos del sistema | W1 completo; asuntos `AP-01`–`AP-08` abiertos |
 
 Dentro de cada fase, las rutas `docs/`, `data/`, `model/` y `evidence/` son relativas a la carpeta de la fase:
 
@@ -18,6 +18,12 @@ Dentro de cada fase, las rutas `docs/`, `data/`, `model/` y `evidence/` son rela
 - `data/`: catálogos y matrices en CSV
 - `model/sysml/`: modelos SysML v2
 - `evidence/`: capturas y evidencias de validación
+
+## Caja Blanca W1
+
+- 30 requisitos del sistema (`ET-REQ-001`–`ET-REQ-030`) con matriz de verificación, trazabilidad NEED–UC–FL–REQ–MoE y registro de asuntos pendientes.
+- Modelo SysML v2: `02_caja_blanca/model/sysml/EcoTrafico_W1.sysml`, validado en Aliot 0.64.4 sin errores.
+- Inventario de artefactos y revisión cruzada de IDs: [`02_caja_blanca/docs/12_Inventario_W1.md`](02_caja_blanca/docs/12_Inventario_W1.md).
 
 ## Equipo
 
